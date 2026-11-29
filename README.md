@@ -1,6 +1,6 @@
 # Campus Helpdesk
 
-Campus Helpdesk is a centralized platform that connects students with university administration, making it easier to report campus issues, request assistance, and stay informed about their resolution.
+Campus Helpdesk is a centralized platform designed to bridge the communication gap between students and university administration. It provides an organized way to report campus-related issues, track complaints, and receive updates. The goal is to make campus support more accessible, transparent, and efficient.
 
 ## Features
 
